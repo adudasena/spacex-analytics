@@ -1,5 +1,7 @@
 # 🚀 SpaceX Analytics Dashboard
 
+**🔗 [Live Demo - Click here to access the project](https://spacex-analytics-adudasena.streamlit.app/)**
+
 An interactive web application built with **Python** to analyze SpaceX launch data using the official REST API.
 
 ## 📌 Overview
